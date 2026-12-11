@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-server/
+dist-electron/
+release/
+client/dist/
+data/
+.env
+*.log
